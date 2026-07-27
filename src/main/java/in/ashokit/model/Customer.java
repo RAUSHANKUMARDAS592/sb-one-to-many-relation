@@ -17,7 +17,7 @@ public class Customer {
     private Long id;
     private String name;
 
-    @OneToMany(cascade = CascadeType.ALL, fetch = FetchType.LAZY)
+    @OneToMany(cascade = CascadeType.ALL, fetch = FetchType.EAGER)
     @JoinColumn(name="customer_id")
     private List<Order> orderList = new ArrayList<>();
 
